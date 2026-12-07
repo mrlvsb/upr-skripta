@@ -117,7 +117,7 @@ vykreslit, komunikují s X serverem, který poté grafiku vykreslí v nějakém 
 Aby toto fungovalo pod Windows, tak musíte na Windows spustit X server, ke kterému se poté připojí
 klient (vaše C SDL aplikace) spuštěná pod systémem WSL.
 
-Návod, jak tento X server na Windows nainstalovat, naleznete např. [zde](https://techcommunity.microsoft.com/t5/windows-dev-appconsult/running-wsl-gui-apps-on-windows-10/ba-p/1493242).
+Návod, jak tento X server na Windows nainstalovat, naleznete např. [zde](https://learn.microsoft.com/en-us/windows/wsl/tutorials/gui-apps).
 
 Zkrácená verze návodu:
 1) Stáhněte a nainstalujte si program [VcXsrv](https://github.com/marchaesen/vcxsrv/releases).

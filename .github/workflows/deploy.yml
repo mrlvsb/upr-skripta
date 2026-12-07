@@ -36,8 +36,8 @@ jobs:
 
             - name: Install mdbook plugins
               run: |
-                cargo install mdbook-plantuml@0.8.0
-                cargo install mdbook-linkcheck@0.7.5
+                cargo +1.96.0 install mdbook-plantuml@0.8.0
+                cargo +1.96.0 install mdbook-linkcheck@0.7.5
 
             - name: Build
               run: mdbook build

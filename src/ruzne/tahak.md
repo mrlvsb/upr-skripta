@@ -46,8 +46,9 @@ $ ./main
   - `char`: znak
 - Čtení (získání hodnoty proměnné): `<název proměnné>`
   ```c
+  int x = vek;
+  int y = vek + 1;
   printf("%d\n", vek);
-  int x = vek + 1;
   ```
 - Zápis (změna hodnoty proměnné): `<název proměnné> = <výraz>;`
   ```c
